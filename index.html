@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>newCheckPoint CSS</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- entete -->
+
+    <header  class="entete">
+        <nav class="navbar">
+            <ul  class="menu">
+                <li><a href="#home">home</a></li>
+                <li><a href="#about">about</a></li>
+                <li><a href="#work">work</a></li>
+                <li><a href="#resume">resume</a></li>
+                <li><a href="#contact">contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- corp -->
+    <main>
+
+        <!-- home -->
+        <section class="home" id="home">
+            <div class="text">
+                <h1>Seynabou Jackson</h1>
+            </div>
+
+            <div class="image">
+                <img src="/img/image.png" alt="">
+            </div>
+        </section>
+
+
+        <!-- about -->
+        <section class="about" id="about">
+            <div class="second_img">
+                <img src="/img/femme_voilee.jpg" alt="">
+
+            </div>
+
+            <div class="second_text">
+                <h2>About me</h2>
+                <p>
+                    Je suis Seynabou Gueye 
+                    je suis une grande passionée du developpement web . 
+                    Je suis à ISM je suis la formation genie logiciel reseaux et systeme mais 
+                    j'ai jamais fais javascript/typescript mais j'aimerais bien le maitriser 
+                    car ces un duo de langages Full stack
+                </p>    
+            </div>
+        </section>
+
+
+        <!-- work -->
+        <section class="work" id="work">
+            <h2>Mes projets</h2>
+            <p>Voilà quelques-uns de mes projets que j'ai pu réaliser :</p>
+
+                <div class="projects">
+                        <div class="project-card">
+                            <img src="img/project1.webp" alt="Projet 1">
+                            <h3>Site Portfolio</h3>
+                            <p>Un site web personnel pour présenter mes compétences et réalisations.</p>
+                            <a href="#" target="_blank" class="btn">Voir le projet</a>
+                        </div>
+
+                            <div class="project-card">
+                                <img src="img/project2.webp" alt="Projet 2">
+                                <h3>Application To-Do</h3>
+                                <p>Une application web pour gérer ses tâches quotidiennes avec JS.</p>
+                                <a href="#" target="_blank" class="btn">Voir le projet</a>
+                            </div>
+
+                        <div class="project-card">
+                            <img src="img/project3.jpg" alt="Projet 3">
+                            <h3>Blog Dynamique</h3>
+                            <p>Un blog développé en PHP/MySQL avec gestion des articles et commentaires.</p>
+                            <a href="#" target="_blank" class="btn">Voir le projet</a>
+                        </div>
+                </div>
+        </section>
+
+
+        <!-- resume -->
+        <section class="resume" id="resume">
+            <h2>Mon cv</h2>
+            <p>mon parcours academique</p>
+            <div class="myCV">
+                <h3>Formation</h3>
+                <ul>
+                    <li><strong>Licence genie logiciel reseaux et systeme en cours</strong> à ISM</li>
+                    <li><strong>Bac S2</strong></li>
+                </ul>
+            </div>
+
+            <div class="myCV">
+                <h3>Competences</h3>
+                <ul>
+                    <li>HTML,CSS ,JS TS</li>
+                    <li>SQL,NoSQL</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <!-- contact -->
+        <section class="contact" id="contact">
+            <h2>Contactez moi</h2>
+
+            <form action="contact_form">
+                <div class="myForm">
+                    <label for="name">Nom</label>
+                    <input type="text" id="name" placeholder="entrez votre nom...">
+                </div>
+                
+                <div class="myForm">
+                    <label for="email">email</label>
+                    <input type="text" id="email " placeholder="entrez votre email...">
+                </div>
+
+                <div class="myForm">
+                    <label for="sujet">sujet</label>
+                    <input type="text" id="sujet" placeholder="entrez votre sujet...">
+                </div>
+
+                <div class="myForm">
+                    <label for="message">message</label>
+                    <textarea name="message" id="message" rows="5" placeholder="entrez votre message..."></textarea>
+                </div>
+
+                <button type="submit">Envoyer</button>
+            </form>      
+        </section>
+    </main>
+
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <h3>Mon Portfolio</h3>
+            <p>Merci de visiter mon site ! N'hésitez pas à me contacter pour collaborer 👋</p>
+
+            <div class="social-links">
+                <a href="#" target="_blank">🌐 Site</a>
+                <a href="#" target="_blank">💼 LinkedIn</a>
+                <a href="#" target="_blank">🐙 GitHub</a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 - Mon Portfolio | Tous droits réservés</p>
+        </div>
+    </footer>
+</body>
+</html>
+
